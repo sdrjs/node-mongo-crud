@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MongoDB + Node.js</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/escapeHtml.js"></script>
+    <script type="module" src="js/AJAX.js"></script>
+    <script type="module" src="js/script.js"></script>
+</head>
+<body>
+    <h2>Список пользователей</h2>
+
+    <form action="" class="form">
+        <div>
+            <label for="username">Имя:</label>
+            <br>
+            <input type="text" id="username" name="name">
+        </div>
+        <div>
+            <label>
+                Возраст:
+                <br>
+                <input type="number" name="age">
+            </label>
+        </div>
+        <div class="form__buttons">
+            <button class="form__save">Сохранить</button>
+            <button type="reset" class="form__reset">Сбросить</button>
+        </div>
+    </form>
+    <br>
+    <table class="users">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Имя</th>
+                <th>Возраст</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</body>
+</html>

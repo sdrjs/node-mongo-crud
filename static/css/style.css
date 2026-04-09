@@ -1,0 +1,15 @@
+.form > div {
+    margin: 10px 0;
+}
+
+.users {
+    border-spacing: 0 10px;
+}
+.users th {
+    text-align: left;
+}
+.users td,
+.users th {
+    min-width: 80px;
+    padding: 0 5px;
+}
